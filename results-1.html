@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="نتيجة اختبار تحديد المستوى وخطة مذاكرة مخصصة لدورة STEP المكثفة 2026." />
+  <meta name="theme-color" content="#070a0f" />
+  <title>النتيجة والخطة — أكاديمية عايد الرسمية</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <div class="ticker" aria-hidden="true">
+    <div class="container tickerInner">
+      <span class="pill">LIVE</span>
+      <span class="line">...</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <a class="brand" href="./index.html" aria-label="العودة للرئيسية">
+          <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="شعار أكاديمية عايد">
+            <defs>
+              <linearGradient id="goldGrad" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0" stop-color="#f4e3a1" />
+                <stop offset="1" stop-color="#d7b15a" />
+              </linearGradient>
+            </defs>
+            <g class="g1">
+              <path d="M10 34c6-18 19-26 35-20 6 2 9 6 9 12 0 12-10 20-22 22-12 2-22-3-22-14z" fill="rgba(215,177,90,.10)" stroke="url(#goldGrad)" stroke-width="2" />
+              <path d="M18 38c8 6 20 4 28-6" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round" />
+              <path d="M25 20h14" stroke="rgba(244,227,161,.65)" stroke-width="2" stroke-linecap="round" />
+              <circle cx="46" cy="19" r="3" fill="rgba(244,227,161,.75)" />
+            </g>
+          </svg>
+          <div>
+            <div class="brandTitle">أكاديمية عايد الرسمية</div>
+            <div class="brandSub">دورة STEP المكثفة 2026</div>
+          </div>
+        </a>
+
+        <button class="nav-toggle" aria-label="فتح القائمة" aria-expanded="false">
+          ☰ القائمة
+        </button>
+
+        <nav class="nav" aria-label="التنقل الرئيسي">
+          <a href="index.html">الرئيسية</a>
+          <a href="course-content.html">محتوى الدورة</a>
+          <a href="faq.html">الأسئلة الشائعة</a>
+          <a href="testimonials.html">قصص النجاح</a>
+          <a href="support.html">الدعم</a>
+          <a href="level-test.html">اختبار المستوى</a>
+          <a href="results.html" aria-current="page">النتيجة والخطة</a>
+          <a href="#" data-cta-register class="ctaLink"></a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:18px">
+    <noscript>
+      <div class="note note--warn">هذا الموقع يحتاج تفعيل JavaScript عشان الاختبار والخطة تشتغل.</div>
+    </noscript>
+
+    <section class="section">
+      <div class="sectionHead">
+        <h1 class="sectionTitle">نتيجتك وخطة مذاكرتك ✅</h1>
+        <div class="sectionDesc">نطلع لك نقاط القوة واللي يحتاج شغل… ثم نعطيك خطة واقعية حسب وقت اختبارك وساعاتك اليومية.</div>
+      </div>
+
+      <div id="needsTest" class="note note--warn hidden">
+        واضح إن ما عندنا نتيجة محفوظة عندك. ارجع لصفحة الاختبار وكمّل 20 سؤال.
+        <div class="mt12"><a class="btn" href="level-test.html">ابدأ اختبار المستوى</a></div>
+      </div>
+
+      <div id="resultsRoot" class="hidden">
+        <div class="grid cols2">
+          <div class="card">
+            <div class="cardTitle">ملخص سريع</div>
+            <div class="cardDesc">يعني وضعك الآن بشكل صريح… بدون تجميل 😄</div>
+            <div class="mt16">
+              <div class="stats">
+                <div class="stat"><div class="k">النتيجة العامة</div><div class="v" id="overall">—</div></div>
+                <div class="stat"><div class="k">مستوى تقريبي</div><div class="v" id="level">—</div></div>
+                <div class="stat"><div class="k">آخر محاولة</div><div class="v" id="when">—</div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="cardTitle">تفصيل الأقسام</div>
+            <div class="mt12">
+              <div class="bars" id="bars"></div>
+            </div>
+            <div class="mt12 small muted">ملاحظة: هذا اختبار تحديد مستوى (20 سؤال)، مو بديل عن اختبار STEP الحقيقي.</div>
+          </div>
+        </div>
+
+        <div class="grid cols2 mt16">
+          <div class="card">
+            <div class="cardTitle">نقاط القوة</div>
+            <div class="cardDesc" id="strengths">—</div>
+          </div>
+          <div class="card">
+            <div class="cardTitle">الأشياء اللي تحتاج تركيز</div>
+            <div class="cardDesc" id="weaknesses">—</div>
+          </div>
+        </div>
+
+        <div class="card mt16">
+          <div class="cardTitle">خطة مذاكرة مخصصة</div>
+          <div class="cardDesc">الخطة هنا مريحة لدماغك: ترتيب واضح + تركيز حسب أخطائك + بدون مصادر زايدة.</div>
+          <div class="mt16" id="plan"></div>
+        </div>
+
+        <div class="card mt16" data-requires-test="true">
+          <div class="cardTitle">السعر والتسجيل</div>
+          <div class="cardDesc">بما أنك خلصت الاختبار… الآن يظهر السعر وزر التسجيل.</div>
+
+          <div class="priceBox mt16">
+            <div class="row">
+              <div>
+                <div class="priceNow" id="priceNow">—</div>
+                <div class="muted">السعر الحالي بعد الاختبار</div>
+              </div>
+              <div style="text-align:left">
+                <div class="priceWas" id="priceWas">—</div>
+                <div class="seats" id="seats">—</div>
+              </div>
+            </div>
+
+            <div class="mt12">
+              <a class="btn" href="register.html">التسجيل وتأكيد الدفع</a>
+              <a class="btn btnGhost" href="faq.html">قبل تدفع… اقرأ الأسئلة الشائعة</a>
+            </div>
+
+            <div class="small muted mt12">السعر الرسمي يظهر هنا للمقارنة فقط، وقد يتغير حسب تحديثات الأكاديمية.</div>
+          </div>
+        </div>
+
+        <div class="card mt16">
+          <div class="cardTitle">أخطاءك مع شرح مختصر</div>
+          <div class="cardDesc">مقصود تكون مختصرة… عشان تراجع بسرعة، مو كتاب.</div>
+          <div class="mt16" id="mistakes"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sectionHead">
+        <h2 class="sectionTitle">ملاحظة صغيرة (مهمة)</h2>
+        <div class="sectionDesc">اللي يرفع الدرجة غالبًا… مو كثرة المصادر. هو الالتزام بالخطة + مراجعة الأخطاء.</div>
+      </div>
+      <div class="note note--ok">قاعد تسوي الشي الصح: قياس → خطة → تنفيذ. كذا تبني نتيجة، مو أمنيات ✨</div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footerInner">
+        <div>© أكاديمية عايد الرسمية — 2026</div>
+        <div class="muted">روابط نسبية + بدون بناء (مناسب لـ GitHub Pages)</div>
+      </div>
+    </footer>
+  </main>
+
+  <div id="assistant" class="assistant" aria-live="polite">
+    <button id="assistantFab" class="assistantFab" aria-label="مساعد التسجيل">؟</button>
+    <div id="assistantPanel" class="assistantPanel" role="dialog" aria-label="مساعد التسجيل" aria-modal="false">
+      <div class="assistantHead">
+        <div>
+          <div class="assistantTitle">مساعد التسجيل</div>
+          <div class="assistantSub">يوجهك لأقرب خطوة</div>
+        </div>
+        <button id="assistantClose" class="assistantClose" aria-label="إغلاق">✕</button>
+      </div>
+
+      <div class="assistantBody">
+        <div class="assistantMsg">الخطة عندك جاهزة. إذا تبي التسجيل… افتح صفحة التسجيل وتأكد من الإيصال.</div>
+        <div class="qa">
+          <button type="button" data-go="register.html" data-requires-test="true">التسجيل</button>
+          <button type="button" data-go="faq.html">الأسئلة الشائعة</button>
+          <button type="button" data-go="support.html">الدعم</button>
+        </div>
+        <div class="assistantHint">نصيحة: لا ترسل أكثر من رسالة… عشان ما تتأخر عليك الخدمة.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toasts" aria-live="polite" aria-relevant="additions"></div>
+
+  <script src="./assets/js/app.js" defer></script>
+  <script src="./assets/js/results.js" defer></script>
+</body>
+</html>

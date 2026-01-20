@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="التسجيل وتأكيد الدفع لدورة STEP المكثفة 2026: بيانات التحويل، رفع الإيصال (إجباري)، وتوليد رسالة تليجرام." />
+  <meta name="theme-color" content="#070a0f" />
+  <title>التسجيل وتأكيد الدفع — أكاديمية عايد الرسمية</title>
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <div class="ticker" aria-hidden="true">
+    <div class="container" style="display:flex; gap:10px; align-items:center">
+      <span class="pill">LIVE</span>
+      <span class="line">التسجيل يظهر بعد اختبار تحديد المستوى</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="./index.html">
+        <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="شعار أكاديمية عايد">
+          <defs>
+            <linearGradient id="gGoldReg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f4e3a1" />
+              <stop offset="0.55" stop-color="#d7b15a" />
+              <stop offset="1" stop-color="#9a7a2b" />
+            </linearGradient>
+          </defs>
+          <rect x="6" y="6" width="52" height="52" rx="18" fill="rgba(255,255,255,0.04)" stroke="rgba(215,177,90,0.28)" />
+          <g class="g1">
+            <path d="M18 42 C24 23, 40 23, 46 42" fill="none" stroke="url(#gGoldReg)" stroke-width="4" stroke-linecap="round"/>
+            <path d="M22 42 L42 42" fill="none" stroke="url(#gGoldReg)" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="46" cy="42" r="2.6" fill="url(#gGoldReg)"/>
+          </g>
+        </svg>
+        <div>
+          <div class="brand__title">أكاديمية عايد الرسمية</div>
+          <div class="brand__sub">التسجيل وتأكيد الدفع</div>
+        </div>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">☰ القائمة</button>
+
+      <nav class="nav" aria-label="التنقل">
+        <a href="index.html">الرئيسية</a>
+        <a href="course-content.html">محتوى الدورة</a>
+        <a href="level-test.html">اختبار المستوى</a>
+        <a href="results.html">النتيجة والخطة</a>
+        <a href="faq.html">الأسئلة الشائعة</a>
+        <a href="support.html">الدعم</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container" data-register-root>
+      <div class="notice" data-requires-test="true">
+        <strong>ملاحظة مهمة</strong>
+        <div class="muted">التفعيل يتم بعد وصول الإيصال للحساب الرسمي والتأكد من البيانات. لا ترسل أكثر من رسالة حتى لا يتأخر الرد.</div>
+      </div>
+
+      <div class="notice" id="needTestNotice">
+        <strong>التسجيل مقفل حاليًا</strong>
+        <div class="muted">حسب رحلة الموقع: لازم تكمل اختبار تحديد المستوى أولًا (20 سؤال) حتى يظهر التسجيل.</div>
+        <div class="mt12"><a class="btn" href="level-test.html">ابدأ اختبار تحديد المستوى</a></div>
+      </div>
+
+      <div class="grid2">
+        <section class="card">
+          <h2 class="h2">بيانات التحويل البنكي</h2>
+          <p class="muted">انسخ البيانات بضغطة واحدة. (التحويل يتم للحساب الرسمي فقط)</p>
+
+          <div class="kvs mt12">
+            <div class="kv"><div class="k">البنك</div><div class="v" id="bankName">بنك الإنماء</div><button class="copy" data-copy="#bankName" type="button">نسخ</button></div>
+            <div class="kv"><div class="k">رقم الحساب</div><div class="v" id="accNo">68206067557000</div><button class="copy" data-copy="#accNo" type="button">نسخ</button></div>
+            <div class="kv"><div class="k">الآيبان</div><div class="v" id="iban">SA4905000068206067557000</div><button class="copy" data-copy="#iban" type="button">نسخ</button></div>
+            <div class="kv"><div class="k">اسم المستفيد</div><div class="v" id="benef">مؤسسة كريتيفا جلوبال لتقنية المعلومات</div><button class="copy" data-copy="#benef" type="button">نسخ</button></div>
+            <div class="kv"><div class="k">غرض التحويل</div><div class="v" id="purpose">مشتريات دورة STEP المكثفة — منصة عايد الرسمية</div><button class="copy" data-copy="#purpose" type="button">نسخ</button></div>
+          </div>
+
+          <div class="divider"></div>
+
+          <h3 class="h3">مساعدة سريعة</h3>
+          <ul class="clean">
+            <li>✅ اكتب غرض التحويل كما هو (يسهّل التتبع).</li>
+            <li>✅ ارفع الإيصال هنا، وبعدها افتح رسالة تليجرام الجاهزة.</li>
+            <li>⚠️ الإيصال إلزامي للتفعيل.</li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h2 class="h2">نموذج التسجيل وتأكيد الدفع</h2>
+          <p class="muted">بعد الإرسال: سيظهر لك زر فتح تليجرام برسالة جاهزة. أرفق الإيصال هناك أيضًا للتأكيد النهائي.</p>
+
+          <form class="form" id="regForm" novalidate>
+            <div class="grid2">
+              <div>
+                <label>الاسم الثلاثي <span class="muted">(إجباري)</span></label>
+                <input id="fullName" name="fullName" type="text" placeholder="مثال: محمد أحمد العتيبي" required />
+              </div>
+              <div>
+                <label>موعد الاختبار</label>
+                <input id="examDate" name="examDate" type="text" placeholder="خلال 14 يوم / خلال شهر / لسا ما حجزت" />
+              </div>
+            </div>
+
+            <div class="grid2">
+              <div>
+                <label>هل اختبرت STEP سابقاً؟</label>
+                <select id="testedBefore" name="testedBefore">
+                  <option value="لا">لا</option>
+                  <option value="نعم">نعم</option>
+                </select>
+              </div>
+              <div>
+                <label>الدرجة السابقة (إن وجدت)</label>
+                <input id="prevScore" name="prevScore" type="number" min="0" max="100" placeholder="مثال: 82" />
+              </div>
+            </div>
+
+            <div class="grid2">
+              <div>
+                <label>الدرجة المستهدفة</label>
+                <input id="targetScore" name="targetScore" type="number" min="60" max="100" placeholder="مثال: 90" />
+              </div>
+              <div>
+                <label>منطقة الاختبار (اختياري)</label>
+                <input id="region" name="region" type="text" placeholder="الرياض / جدة / الشرقية / ..." />
+              </div>
+            </div>
+
+            <div class="grid2">
+              <div>
+                <label>وسيلة التواصل المفضلة (اختياري)</label>
+                <select id="contactMethod" name="contactMethod">
+                  <option value="">—</option>
+                  <option value="تليجرام">تليجرام</option>
+                  <option value="واتساب">واتساب</option>
+                  <option value="إيميل">إيميل</option>
+                </select>
+              </div>
+              <div>
+                <label>حساب/رقم التواصل (اختياري)</label>
+                <input id="contactValue" name="contactValue" type="text" placeholder="مثال: @username أو 05xxxxxxxx" />
+              </div>
+            </div>
+
+            <div>
+              <label>رفع الإيصال <span class="muted">(صورة أو PDF — إجباري)</span></label>
+              <input id="receipt" name="receipt" type="file" accept="image/*,application/pdf" required />
+              <div class="muted mt8" id="receiptHint">لن يتم رفع الملف لأي سيرفر (الموقع ثابت). الهدف: تأكيد أنك جهّزته + حفظ الاسم والتفاصيل محليًا.</div>
+            </div>
+
+            <div>
+              <label>ملاحظات إضافية (اختياري)</label>
+              <textarea id="notes" name="notes" placeholder="أي ملاحظة مهمة للتفعيل أو الاستفسار"></textarea>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="checks">
+              <label><input id="c1" type="checkbox" required /> أتعهد بعدم مشاركة محتوى الدورة أو إعادة نشره أو تسريبه بأي شكل.</label>
+              <label><input id="c2" type="checkbox" required /> أقر أن التحويل تم للحساب البنكي الرسمي المرفق في الموقع، وأن بياناتي صحيحة.</label>
+              <label><input id="c3" type="checkbox" required /> أفهم أن تفعيل الاشتراك يتم بعد تأكيد الإيصال عبر الحساب الرسمي.</label>
+            </div>
+
+            <div class="mt16" style="display:flex; gap:10px; flex-wrap:wrap">
+              <button class="btn" type="submit">تجهيز رسالة تليجرام</button>
+              <button class="btn ghost" type="button" id="clearLocal">مسح بياناتي المحلية</button>
+            </div>
+
+            <div class="divider"></div>
+
+            <div id="afterSubmit" class="hidden">
+              <h3 class="h3">الخطوة الأخيرة</h3>
+              <p class="muted">انسخ النص أو افتح تليجرام مباشرة. ثم أرفق الإيصال داخل المحادثة للتأكيد النهائي.</p>
+
+              <div class="kvs">
+                <div class="kv"><div class="k">نص الرسالة</div><div class="v" id="tgMsg" style="white-space:pre-wrap"></div><button class="copy" data-copy="#tgMsg" type="button">نسخ</button></div>
+              </div>
+
+              <div class="mt12" style="display:flex; gap:10px; flex-wrap:wrap">
+                <a class="btn" id="openTelegram" target="_blank" rel="noopener">فتح تليجرام</a>
+                <button class="btn ghost" id="downloadTxt" type="button">تحميل الرسالة TXT</button>
+              </div>
+
+              <div class="notice mt16">
+                <strong>تنبيه صغير (لكن مهم)</strong>
+                <div class="muted">فضلاً لا ترسل أكثر من رسالة حتى لا يتأخر الرد عليك. وأرفق الإيصال مرة ثانية داخل تليجرام كما هو مطلوب.</div>
+              </div>
+            </div>
+
+            <p class="muted mt16">تواصل الحساب الرسمي: <span class="mono">@Ayed_Academy_2026</span></p>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div>© <span data-year></span> أكاديمية عايد الرسمية — دورة STEP المكثفة 2026</div>
+      <div class="muted">ملاحظة: الموقع ثابت (Static). لا يتم رفع الإيصالات على الإنترنت من خلال هذا النموذج.</div>
+    </div>
+  </footer>
+
+  <!-- Floating Assistant -->
+  <div id="assistant" class="assistant" aria-label="مساعد التسجيل">
+    <button id="assistantFab" class="fab" type="button" aria-label="فتح مساعد التسجيل">
+      <span class="dot"></span>
+      <span>مساعد</span>
+    </button>
+
+    <div id="assistantPanel" class="panel" role="dialog" aria-modal="false" aria-label="مساعد التسجيل">
+      <div class="assistantHead">
+        <div>
+          <div class="assistantTitle">مساعد سريع</div>
+          <div class="assistantSub">يوجهك للخطوة الصح</div>
+        </div>
+        <button id="assistantClose" class="x" type="button" aria-label="إغلاق">✕</button>
+      </div>
+
+      <div class="assistantBody">
+        <div class="assistantMsg">قبل التسجيل: لازم اختبار المستوى. بعدها السعر وزر التسجيل يظهرون تلقائيًا.</div>
+        <div class="qa">
+          <button type="button" data-go="level-test.html">ابدأ اختبار المستوى</button>
+          <button type="button" data-go="results.html" data-requires-test="true">افتح الخطة</button>
+          <button type="button" data-go="support.html">الدعم</button>
+        </div>
+        <div class="assistantHint">إذا ما ظهر زر التسجيل: اختبر أولًا… وباقي الأمور تمشي 💡</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toasts" aria-live="polite" aria-relevant="additions"></div>
+
+  <script src="./assets/js/app.js" defer></script>
+  <script src="./assets/js/register.js" defer></script>
+</body>
+</html>
